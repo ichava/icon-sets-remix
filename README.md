@@ -1,9 +1,10 @@
 # ichava/icon-sets-remix
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-remix)](https://packagist.org/packages/ichava/icon-sets-remix)
 [![Tests](https://github.com/ichava/icon-sets-remix/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-remix/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-remix/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-remix/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-remix` is not on Packagist, and installs come from the GitHub tags.
 
 > Remix Icon for the Ichava Laravel icon ecosystem: 3,188 SVGs in 20 categories, vendored from `Remix-Design/RemixIcon` at `v4.8.0` 4.8.0.
 
